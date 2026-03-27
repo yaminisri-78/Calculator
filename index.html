@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app" aria-label="Digital calculator">
+      <section class="calc" role="application" aria-label="Calculator">
+        <header class="calc__header">
+          <h1 class="calc__title">Calculator</h1>
+        </header>
+
+        <div class="display" aria-live="polite" aria-atomic="true">
+          <div class="display__expr" id="expr" aria-label="Expression"></div>
+          <output class="display__value" id="display" aria-label="Display" for="keys">0</output>
+        </div>
+
+        <div class="keys" id="keys" aria-label="Calculator keys">
+          <button class="key key--fn" data-action="clear" aria-label="Clear (Esc)">AC</button>
+          <button class="key key--fn" data-action="sign" aria-label="Toggle sign">±</button>
+          <button class="key key--fn" data-action="percent" aria-label="Percent">%</button>
+          <button class="key key--op" data-op="/" aria-label="Divide (/)">÷</button>
+
+          <button class="key" data-digit="7" aria-label="7">7</button>
+          <button class="key" data-digit="8" aria-label="8">8</button>
+          <button class="key" data-digit="9" aria-label="9">9</button>
+          <button class="key key--op" data-op="*" aria-label="Multiply (*)">×</button>
+
+          <button class="key" data-digit="4" aria-label="4">4</button>
+          <button class="key" data-digit="5" aria-label="5">5</button>
+          <button class="key" data-digit="6" aria-label="6">6</button>
+          <button class="key key--op" data-op="-" aria-label="Subtract (-)">−</button>
+
+          <button class="key" data-digit="1" aria-label="1">1</button>
+          <button class="key" data-digit="2" aria-label="2">2</button>
+          <button class="key" data-digit="3" aria-label="3">3</button>
+          <button class="key key--op" data-op="+" aria-label="Add (+)">+</button>
+
+          <button class="key key--wide" data-digit="0" aria-label="0">0</button>
+          <button class="key" data-action="dot" aria-label="Decimal point (.)">.</button>
+          <button class="key key--eq" data-action="equals" aria-label="Equals (Enter)">=</button>
+        </div>
+
+        <footer class="hint" aria-label="Keyboard shortcuts">
+          <span>Keyboard: digits, <kbd>+</kbd> <kbd>-</kbd> <kbd>*</kbd> <kbd>/</kbd>, <kbd>Enter</kbd>, <kbd>Backspace</kbd>, <kbd>Esc</kbd></span>
+        </footer>
+      </section>
+    </main>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
